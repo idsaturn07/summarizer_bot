@@ -88,35 +88,33 @@ http://localhost:7860
 ```
 
 ### 🌐 Example URLs
-https://en.wikipedia.org/wiki/Artificial_intelligence
-
-https://www.bbc.com/news/technology
-
-https://medium.com
+- https://en.wikipedia.org/wiki/Artificial_intelligence
+-  https://www.bbc.com/news/technology
+-https://medium.com
 
 ### ⚠️ Limitations
-Uses GPT-3.5-Turbo only
-No handling for OpenAI API rate limits
-Some websites may block automated browsers
-Not suitable for very long, login-required, or paywalled pages
-No caching; repeated requests consume tokens again
-Async execution may cause issues in notebook environments
+- Uses GPT-3.5-Turbo only
+- No handling for OpenAI API rate limits
+- Some websites may block automated browsers
+- Not suitable for very long, login-required, or paywalled pages
+- No caching; repeated requests consume tokens again
+- Async execution may cause issues in notebook environments
 
 ### 🛠️ Tech Stack
-Python
-Playwright
-BeautifulSoup4
-OpenAI API
-Gradio
-python-dotenv
+- Python
+- Playwright
+- BeautifulSoup4
+- OpenAI API
+- Gradio
+- python-dotenv
 
 ### 🔮 Future Improvements
-PDF summarization support
-Improved content extraction logic
-Token usage optimization
-Model selection option
-Deployment using Docker or Hugging Face
-Summary download or history feature
+- PDF summarization support
+- Improved content extraction logic
+- Token usage optimization
+- Model selection option
+- Deployment using Docker or Hugging Face
+- Summary download or history feature
 
 ### 📄 License
 This project is licensed under the MIT License.
