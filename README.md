@@ -90,7 +90,7 @@ http://localhost:7860
 ### 🌐 Example URLs
 - https://en.wikipedia.org/wiki/Artificial_intelligence
 -  https://www.bbc.com/news/technology
--https://medium.com
+- https://medium.com
 
 ### ⚠️ Limitations
 - Uses GPT-3.5-Turbo only
